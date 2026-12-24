@@ -3,11 +3,12 @@
   <remote name="aosp" fetch="https://android.googlesource.com" review="https://android-review.googlesource.com/"/>
   <remote name="grapheneos" fetch="https://github.com/GrapheneOS/" revision="refs/tags/2026121600"/>
   <remote name="grapheneos-gitlab" fetch="https://gitlab.com/grapheneos/" revision="refs/tags/2026121600"/>
+  <remote name="kristellar" fetch="https://github.com/keir-rs/" revision="refs/heads/kristellar"/>
   
   <default remote="aosp" revision="refs/tags/android-17.0.0_r2" sync-j="4"/>
   
   <project name="adevtool" path="vendor/adevtool" remote="grapheneos" revision="5ca02eea130cf43eb0f62e92a60b53ef47e82f88" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
-  <project name="branding" remote="grapheneos" revision="c0115f61f1fec0ae4d0a7a7b45d08845c0b8ad8e" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
+  <project name="branding" remote="kristellar" revision="refs/heads/kristellar"/>
   <project name="device/amlogic/yukawa" revision="e9ea916ac0a56da743022520a01f7b11386dd91f" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="device,pdk,yukawa"/>
   <project name="device/amlogic/yukawa-kernel" revision="ff822d1ec33dc9a8225d34a1c576f8af26fdb0fd" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="device,pdk,yukawa" clone-depth="2"/>
   <project name="device/generic/arm64" revision="71380158d818de918338e34a9cb72316fe3cfa4e" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="pdk"/>
@@ -942,7 +943,7 @@
   <project name="platform/tools/trebuchet" path="tools/trebuchet" revision="1f24c97f1189598850b3aee42f503ca2258b61fa" upstream="refs/tags/android-17.0.0_r2" dest-branch="refs/tags/android-17.0.0_r2" groups="cts,pdk,pdk-cw-fs,pdk-fs,tools"/>
   <project name="platform_art" path="art" remote="grapheneos" revision="1d09eb2d22919ace5e7cd717b265cfe100ace422" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk"/>
   <project name="platform_bionic" path="bionic" remote="grapheneos" revision="e1e67306b5636a10336722ae5f1f437f7cbf8eaf" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk"/>
-  <project name="platform_bootable_recovery" path="bootable/recovery" remote="grapheneos" revision="4cb5994037fac9c20ba8de1aa1c35883f363f62e" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk"/>
+  <project name="platform_bootable_recovery" path="bootable/recovery" remote="kristellar" revision="refs/heads/kristellar" groups="pdk"/>
   <project name="platform_build" path="build/make" remote="grapheneos" revision="34ce5fabd674dbc3d9523ce8cd506df76ee23750" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk"/>
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default"/>
@@ -979,7 +980,7 @@
   <project name="platform_external_talkback" path="external/talkback" remote="grapheneos" revision="cd7e4aafe2e228fd3767129623cd0d1dda7384d0" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" clone-depth="1"/>
   <project name="platform_external_vanadium" path="external/vanadium" remote="grapheneos-gitlab" revision="2703546814d2d1e06dc7ad0ae9637963c060818d" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" clone-depth="1"/>
   <project name="platform_frameworks_av" path="frameworks/av" remote="grapheneos" revision="b4e524f7852c0be704509842210156553edadf27" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk,sysui-studio"/>
-  <project name="platform_frameworks_base" path="frameworks/base" remote="grapheneos" revision="7bd69b2386513c122654246ce47ee84a3b73f0c0" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
+  <project name="platform_frameworks_base" path="frameworks/base" remote="kristellar" revision="refs/heads/kristellar" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
   <project name="platform_frameworks_libs_systemui" path="frameworks/libs/systemui" remote="grapheneos" revision="27c329928431c1355e596149944abd9bd2e4c5ab" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-cw-fs,pdk-fs,sysui-studio"/>
   <project name="platform_frameworks_native" path="frameworks/native" remote="grapheneos" revision="29ef5bb0d8a1f4448e844c8b4940764d53138d66" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk,sysui-studio"/>
   <project name="platform_frameworks_opt_net_wifi" path="frameworks/opt/net/wifi" remote="grapheneos" revision="f198d9871ad14112fe4f3f60d903166fbe91bcfe" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk,sysui-studio"/>
@@ -992,7 +993,7 @@
   <project name="platform_packages_apps_CellBroadcastReceiver" path="packages/apps/CellBroadcastReceiver" remote="grapheneos" revision="64b8b2ff1061ad5c718c87ed3a733ba84240876f" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform_packages_apps_Contacts" path="packages/apps/Contacts" remote="grapheneos" revision="5e65482ca7aa1ce83b4b275f1e22aabaac6a1bd6" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
   <project name="platform_packages_apps_DeskClock" path="packages/apps/DeskClock" remote="grapheneos" revision="7e04cd4bec8c1d9e1579eaa5b3089fe6042a0cb8" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
-  <project name="platform_packages_apps_Dialer" path="packages/apps/Dialer" remote="grapheneos" revision="64cdb5a3ddcc413d8543362edeaf4ada55727b87" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
+  <project name="platform_packages_apps_Dialer" path="packages/apps/Dialer" remote="kristellar" revision="refs/heads/kristellar" groups="pdk-fs"/>
   <project name="platform_packages_apps_DocumentsUI" path="packages/apps/DocumentsUI" remote="grapheneos" revision="f692671cf908f734345cf64016e3966a8337b104" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-cw-fs,pdk-fs"/>
   <project name="platform_packages_apps_EmergencyInfo" path="packages/apps/EmergencyInfo" remote="grapheneos" revision="73d7353095e72250b328fd3bf2307f1d7f157573" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
   <project name="platform_packages_apps_ExactCalculator" path="packages/apps/ExactCalculator" remote="grapheneos" revision="15cd49cc3c6ee83329b4f76ac5b261f201eaf7bc" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
@@ -1002,9 +1003,9 @@
   <project name="platform_packages_apps_LogViewer" path="packages/apps/LogViewer" remote="grapheneos" revision="75333e999c96d79c5b679660cd7547628d95af4d" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
   <project name="platform_packages_apps_NetworkLocation" path="packages/apps/NetworkLocation" remote="grapheneos" revision="894f4083b3b28b132e323bc6121479313b7ab35f" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
   <project name="platform_packages_apps_Seedvault" path="packages/apps/Seedvault" remote="grapheneos" revision="ab8bf964439d42e1dcb3fd0179158cbc25681969" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
-  <project name="platform_packages_apps_Settings" path="packages/apps/Settings" remote="grapheneos" revision="6dbab284ea1c3794985050f798b09195f0cdc10e" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
+  <project name="platform_packages_apps_Settings" path="packages/apps/Settings" remote="kristellar" revision="refs/heads/kristellar" groups="pdk-cw-tvc,pdk-fs,sysui-studio"/>
   <project name="platform_packages_apps_SettingsIntelligence" path="packages/apps/SettingsIntelligence" remote="grapheneos" revision="fcff692171eb83665e9f39d415453bc6797b5b1b" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
-  <project name="platform_packages_apps_SetupWizard2" path="packages/apps/SetupWizard2" remote="grapheneos" revision="3982cfc3536620c17b2ec5c3494af0fb2a58a633" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
+  <project name="platform_packages_apps_SetupWizard2" path="packages/apps/SetupWizard2" remote="kristellar" revision="refs/heads/kristellar"/>
   <project name="platform_packages_apps_StorageManager" path="packages/apps/StorageManager" remote="grapheneos" revision="ce4182a05c82fd00443b5cb2f0b57229e9aee7ee" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs"/>
   <project name="platform_packages_apps_ThemePicker" path="packages/apps/ThemePicker" remote="grapheneos" revision="a2d2a997552fd402275c663040f27d9e25f3e8f0" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600" groups="pdk-fs,sysui-studio"/>
   <project name="platform_packages_apps_Updater" path="packages/apps/Updater" remote="grapheneos" revision="bfe6ad3f57b7bc4271244b2ab6069698b5975748" upstream="refs/tags/2026121600" dest-branch="refs/tags/2026121600"/>
